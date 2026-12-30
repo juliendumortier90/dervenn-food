@@ -56,11 +56,11 @@ export class DervennFoodStack extends Stack {
     };
 
     const lambdaDefaults: Partial<lambdaNodejs.NodejsFunctionProps> = {
-      runtime: lambda.Runtime.NODEJS_20_X,
+      runtime: lambda.Runtime.NODEJS_24_X,
       timeout: Duration.seconds(10),
       memorySize: 256,
       bundling: {
-        target: "node20",
+        target: "node24",
         sourceMap: true
       }
     };
